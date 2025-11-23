@@ -1,9 +1,13 @@
-# Hola!
-- [visit my website](https://arpit.tk)
+# Hi, I'm Arpit Batra 👋  
+**Documentation Engineer II @ Storyblok**  
+I work on developer-facing documentation, technical blog posts, and content architecture. Experimenting a lot with AI as well!
+
+## Connect
+
+- **Website:** https://arpit.tk  
+- **GitHub:** You're already here :)  
+- **LinkedIn:** https://linkedin.com/in/arpitbatra123 
 
 
-If my open source work helped you in any way:
-
-[![](https://user-images.githubusercontent.com/21967563/107871095-922cff80-6ec4-11eb-9893-a9269742d7cf.png)](https://www.buymeacoffee.com/arpitbatra123)
-
+> “Keep Moving Forward.”  
 
