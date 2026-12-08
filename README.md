@@ -7,6 +7,7 @@ I work on developer-facing documentation, technical blog posts, and content arch
 - **Website:** https://arpit.si  
 - **GitHub:** You're already here :)  
 - **LinkedIn:** https://linkedin.com/in/arpitbatra123 
+- **Storyblok:** https://www.storyblok.com/authors/arpit-batra  
 
 
 > “Keep Moving Forward.”  
